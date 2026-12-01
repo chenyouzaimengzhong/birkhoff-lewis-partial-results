@@ -1,0 +1,41 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  node:
+    name: Certificates (Node.js)
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verification scripts
+        working-directory: code
+        run: |
+          for f in verify-*.js; do
+            echo "== $f"
+            node "$f"
+          done
+      - name: Conjecture A on 12–22 vertices
+        working-directory: code
+        run: node search-normalized-slope.js graph6 '反例搜尋資料/plantri-' 12 13 14 15 16 17 18 19 20 21 22
+
+  python:
+    name: Independent re-implementation (Python)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install sympy
+      - working-directory: code/independent
+        run: |
+          python chrom_frontier.py --icosahedron
+          python royle_family.py

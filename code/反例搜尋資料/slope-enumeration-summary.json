@@ -1,0 +1,156 @@
+{
+  "enumerated": 124560,
+  "sampled": 180,
+  "negativeCoefficientsFound": 0,
+  "orders": [
+    {
+      "order": 12,
+      "checked": 1,
+      "maxWidth": 6
+    },
+    {
+      "order": 13,
+      "checked": 0,
+      "maxWidth": 0
+    },
+    {
+      "order": 14,
+      "checked": 1,
+      "maxWidth": 6
+    },
+    {
+      "order": 15,
+      "checked": 1,
+      "maxWidth": 7
+    },
+    {
+      "order": 16,
+      "checked": 3,
+      "maxWidth": 7
+    },
+    {
+      "order": 17,
+      "checked": 4,
+      "maxWidth": 7
+    },
+    {
+      "order": 18,
+      "checked": 12,
+      "maxWidth": 8
+    },
+    {
+      "order": 19,
+      "checked": 23,
+      "maxWidth": 8
+    },
+    {
+      "order": 20,
+      "checked": 73,
+      "maxWidth": 8
+    },
+    {
+      "order": 21,
+      "checked": 191,
+      "maxWidth": 8
+    },
+    {
+      "order": 22,
+      "checked": 649,
+      "maxWidth": 8
+    },
+    {
+      "order": 23,
+      "checked": 2054,
+      "maxWidth": 8
+    },
+    {
+      "order": 24,
+      "checked": 7209,
+      "maxWidth": 8
+    },
+    {
+      "order": 25,
+      "checked": 24963,
+      "maxWidth": 8
+    },
+    {
+      "order": 26,
+      "checked": 89376,
+      "maxWidth": 9
+    }
+  ],
+  "sample": [
+    {
+      "order": 40,
+      "checked": 20,
+      "coefficientFailures": 0,
+      "intervalFailures": 0,
+      "unresolved": 0,
+      "maxWidth": 6
+    },
+    {
+      "order": 42,
+      "checked": 20,
+      "coefficientFailures": 0,
+      "intervalFailures": 0,
+      "unresolved": 0,
+      "maxWidth": 9
+    },
+    {
+      "order": 52,
+      "checked": 20,
+      "coefficientFailures": 0,
+      "intervalFailures": 0,
+      "unresolved": 0,
+      "maxWidth": 6
+    },
+    {
+      "order": 62,
+      "checked": 20,
+      "coefficientFailures": 0,
+      "intervalFailures": 0,
+      "unresolved": 0,
+      "maxWidth": 8
+    },
+    {
+      "order": 72,
+      "checked": 20,
+      "coefficientFailures": 0,
+      "intervalFailures": 0,
+      "unresolved": 0,
+      "maxWidth": 8
+    },
+    {
+      "order": 82,
+      "checked": 20,
+      "coefficientFailures": 0,
+      "intervalFailures": 0,
+      "unresolved": 0,
+      "maxWidth": 9
+    },
+    {
+      "order": 92,
+      "checked": 20,
+      "coefficientFailures": 0,
+      "intervalFailures": 0,
+      "unresolved": 0,
+      "maxWidth": 8
+    },
+    {
+      "order": 98,
+      "checked": 20,
+      "coefficientFailures": 0,
+      "intervalFailures": 0,
+      "unresolved": 0,
+      "maxWidth": 9
+    },
+    {
+      "order": 100,
+      "checked": 20,
+      "coefficientFailures": 0,
+      "intervalFailures": 0,
+      "unresolved": 0,
+      "maxWidth": 8
+    }
+  ]
+}
